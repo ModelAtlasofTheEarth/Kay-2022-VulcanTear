@@ -21,7 +21,7 @@ Ben Kay ([0000-0002-9738-7277](https://orcid.org/0000-0002-9738-7277))
 
 **Model name:**  
 
-_Vulcan 2022 magnetotelluric survey, South Australia: tear 3D electrical resistivity model_  
+_Vulcan 2022 magnetotelluric survey, South Australia: 3D electrical resistivity 'tear' model_  
 
 **License:**  
 
