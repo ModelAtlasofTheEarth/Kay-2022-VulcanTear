@@ -1,0 +1,126 @@
+{
+ "sites": "sites.json",
+ "fields": [
+  {
+   "label": "Resistivity",
+   "unit": "Ω·m",
+   "volume": "resistivity.vti",
+   "vmin": 1,
+   "vmax": 1000,
+   "cmap": "ryb",
+   "solid": {
+    "max": 30,
+    "below_km": 1
+   },
+   "surfaces": [
+    100
+   ]
+  }
+ ],
+ "defaults": {
+  "from": [
+   1,
+   -1,
+   1.1
+  ],
+  "viewAngle": 30,
+  "ve": 1,
+  "marker": "cube",
+  "show": {
+   "walls": true,
+   "outline": true,
+   "axes": true,
+   "sites": false
+  },
+  "slices": {
+   "showDepth": false,
+   "showX": false,
+   "showY": false
+  },
+  "showSolid": true,
+  "solidOpacity": 100,
+  "surfaceOpacity": 40
+ },
+ "views": [
+  {
+   "name": "From above",
+   "defaults": {
+    "viewAngle": 30,
+    "ve": 1,
+    "marker": "cube",
+    "show": {
+     "walls": true,
+     "outline": true,
+     "axes": true,
+     "sites": false
+    },
+    "slices": {
+     "showDepth": false,
+     "showX": false,
+     "showY": false
+    },
+    "showSolid": true,
+    "solidOpacity": 100,
+    "surfaceOpacity": 40,
+    "view": "above"
+   },
+   "field": null
+  },
+  {
+   "name": "From the south",
+   "defaults": {
+    "viewAngle": 45,
+    "ve": 1,
+    "marker": "cube",
+    "show": {
+     "walls": true,
+     "outline": true,
+     "axes": true,
+     "sites": false
+    },
+    "slices": {
+     "showDepth": false,
+     "showX": false,
+     "showY": false
+    },
+    "showSolid": true,
+    "solidOpacity": 100,
+    "surfaceOpacity": 40,
+    "view": "south",
+    "tilt": 12
+   },
+   "field": null
+  },
+  {
+   "name": "From the east",
+   "defaults": {
+    "viewAngle": 45,
+    "ve": 1,
+    "marker": "cube",
+    "show": {
+     "walls": true,
+     "outline": true,
+     "axes": true,
+     "sites": false
+    },
+    "slices": {
+     "showDepth": false,
+     "showX": false,
+     "showY": false
+    },
+    "showSolid": true,
+    "solidOpacity": 100,
+    "surfaceOpacity": 40,
+    "view": "east",
+    "tilt": 12
+   },
+   "field": null
+  }
+ ],
+ "fit": "fit.json",
+ "defaultsName": "Cut-away from the south-east",
+ "fitRmsRange": [
+  0.5,
+  2
+ ]
+}
